@@ -3,9 +3,6 @@ import { SidebarTrigger } from "@/components/ui/sidebar";
 
 export default function Home() {
   return (
-    <div className="flex bg-zinc-50 font-sans dark:bg-black">
-      <AppSidebar />
-      <SidebarTrigger />
-    </div>
+    <div className="flex bg-zinc-50 font-sans dark:bg-black">Home page</div>
   );
 }
